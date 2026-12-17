@@ -1,9 +1,9 @@
 {
-  "name": "agentcore-template",
-  "displayName": "Agent Core Template",
+  "name": "amogaagent-woo-analyst",
+  "displayName": "Woo Sales Analyst",
   "type": "eve",
-  "version": "0.5.0",
-  "description": "Template for amoga agents: AG-UI for web, AI SDK, Slack and Telegram, bot flows, approvals and observability. Copy it and add your own tools, cards and instructions.",
+  "version": "0.1.0",
+  "description": "AI sales analyst for a WooCommerce store. Reads sales, orders, products, customers and coupons through the read-only Woo MCP server.",
   "boilerplate": "amogaagent",
   "framework": { "name": "eve", "version": "1.11" },
   "runModes": ["api", "native"],

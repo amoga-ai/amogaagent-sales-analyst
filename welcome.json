@@ -1,7 +1,10 @@
 {
-  "title": "My Agent",
-  "subtitle": "Describe what this agent helps with.",
+  "title": "Woo Sales Analyst",
+  "subtitle": "Ask about sales, orders, products and customers.",
   "starterPrompts": [
-    "What can you help me with?"
+    "How were sales this month?",
+    "Show the top 5 orders",
+    "How many orders are still processing?",
+    "Compare this month with last month"
   ]
 }
